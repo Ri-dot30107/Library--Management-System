@@ -34,3 +34,13 @@ The project uses MySQL with three tables:
 6. Run the application:
 
    python main.py
+   ## Screenshots
+
+### Search Book
+![Search Book](search-book.png)
+
+### Issue Book
+![Issue Book](issue-book.png)
+
+### Return Book
+![Return Book](Return_Book.png)
